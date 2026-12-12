@@ -1,57 +1,50 @@
 export const references = [
-
-    {
-        id: "reference_campaign_current_state",
-        title: "Current Campaign State",
-        label: "Current State",
-        category: "campaign-summary",
-        type: "gm-reference",
-        modeId: "campaign_placeholder",
-        campaignId: "campaign_placeholder",
-        arcId: "vanished_island",
-
-        summary:
-            "The party has repelled a sahuagin ship attack near the island shore; one sailor was abducted. The next objective is pursuit below.",
-
-        details: [
-            "The ship attack has ended; a sailor was abducted by sahuagin retrieval crews.",
-            "Time passes differently on the island than on the surrounding water.",
-            "The four pyramids and dry fountain remain unexplored.",
-            "The fate of the missing ships remains unknown.",
-        ],
-    },
-
-    {
-        id: "reference_known_vs_hidden_truth",
-        title: "Known and Hidden Truths",
-        label: "Known vs. Hidden",
-        category: "gm-truth",
-        type: "gm-reference",
-        modeId: "campaign_placeholder",
-        campaignId: "campaign_placeholder",
-        arcId: "vanished_island",
-
-        knownToPlayers: [
-            "Ships have been disappearing.",
-            "The island behaved impossibly when approached.",
-            "The island contains a jungle and ancient ceremonial structures.",
-            "A distress flare was launched from their ship.",
-        ],
-
-        hiddenFromPlayers: [
-            "Time passes differently on the island and the surrounding water.",
-            "Merfolk are presently attacking the ship.",
-            "The island's magic is connected to the ship disappearances.",
-        ],
-
-        unresolved: [
-            "Why the merfolk are attacking",
-            "Where the missing ships and crews are",
-            "Who built the pyramids",
-            "What the central fountain does",
-            "Whether the island can be escaped normally",
-        ],
-    },
+  {
+    "id": "reference_campaign_current_state",
+    "title": "Current Campaign State",
+    "label": "Current State",
+    "category": "campaign-summary",
+    "type": "gm-reference",
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "summary": "The party has repelled a sahuagin ship attack near the island shore; one sailor was abducted. The next objective is pursuit below.",
+    "details": [
+      "The ship attack has ended; a sailor was abducted by sahuagin retrieval crews.",
+      "Time passes differently on the island than on the surrounding water.",
+      "The four pyramids and dry fountain remain unexplored.",
+      "The fate of the missing ships remains unknown."
+    ]
+  },
+  {
+    "id": "reference_known_vs_hidden_truth",
+    "title": "Known and Hidden Truths",
+    "label": "Known vs. Hidden",
+    "category": "gm-truth",
+    "type": "gm-reference",
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "knownToPlayers": [
+      "Ships have been disappearing.",
+      "The island behaved impossibly when approached.",
+      "The island contains a jungle and ancient ceremonial structures.",
+      "A distress flare was launched from their ship.",
+      "The ship attack was repelled; one sailor was abducted."
+    ],
+    "hiddenFromPlayers": [
+      "The retrieval crews seek living evidence of surface civilization.",
+      "A covert suppression cell conceals earlier arrivals.",
+      "The four pyramids enable a deliberate return when restored."
+    ],
+    "unresolved": [
+      "Why the merfolk are attacking",
+      "Where the missing ships and crews are",
+      "Who built the pyramids",
+      "What the central fountain does",
+      "Whether the island can be escaped normally"
+    ]
+  },
   {
     "modeId": "campaign_placeholder",
     "campaignId": "campaign_placeholder",
@@ -82,7 +75,9 @@ export const references = [
       "The whirlpool is a two-way engineered portal to an air-filled receiving bay.",
       "Rhythmic current and underwater carvings reveal its artificial nature.",
       "A guide or transit controls can return visitors to the surface; never make entry a single-check bottleneck.",
-      "The Deep Ones can provide chewable temporary underwater-breathing aid outside air pockets; exact duration remains GM-defined."
+      "The Deep Ones can provide chewable temporary underwater-breathing aid outside air pockets; exact duration remains GM-defined.",
+      "GM ruling (proposed): breathing aid lasts 8 hours, renewable; Ilyr provides enough for the visit and explains renewal. Dry bays remain safe without it.",
+      "Portal entry is safe; checks address outer turbulence or equipment, not whether the story continues. Return via Ilyr or Grukk."
     ]
   },
   {
@@ -99,7 +94,9 @@ export const references = [
       "Ship A: survivors held and questioned by Restorationists; recoverable.",
       "Ship B: intercepted by a covert suppression cell; manifests erased; fate of crew can be established through investigation.",
       "Ship C: trapped in a damaged transit corridor; a possible future rescue.",
-      "These are proposed placeholders, not previously established vessel names or canon."
+      "These are proposed placeholders, not previously established vessel names or canon.",
+      "Clue redundancy: survivor testimony in quarters, independent receipts in registry, marked cargo in repository. Loss of one lead does not erase the others.",
+      "Exact ship names and final outcomes remain provisional; do not assume all missing crews are dead."
     ]
   },
   {
@@ -153,7 +150,9 @@ export const references = [
       "Other sailors: some alive in the city, some records suppressed, some potentially trapped in transit.",
       "Helpful: Ilyr Venn, Thaless, possibly Grukk; skeptical but not automatically hostile: Varesh.",
       "Concealing evidence: Sereth Nhal and the suppression cell, not all Continuance members.",
-      "Exit: the transit portal is two-way; access is possible with guidance or local controls."
+      "Exit: the transit portal is two-way; access is possible with guidance or local controls.",
+      "Optional combat: territorial predator at portal or cargo guardian released by Sereth. Use a level-appropriate existing stat block; guardian tries to seal gates and restrain intruders, not pursue beyond repository.",
+      "No mandatory combat or political allegiance is required to return home."
     ]
   }
 ];

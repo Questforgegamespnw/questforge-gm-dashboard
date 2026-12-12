@@ -10,10 +10,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_receiving_bay"
     ],
-    "currentState": "Dockhands and clerks are trying to finish a normal shift despite an unusual arrival.",
+    "currentState": "A porter sorts salvaged rope while a clerk checks Grukk’s paperwork.",
     "hookLine": "Another one? Did they at least bring the paperwork?",
     "quickLines": [
-      "Another one? Did they at least bring the paperwork?"
+      "Another one? Did they at least bring the paperwork?",
+      "Please keep the arrival pool clear.",
+      "Outbound passage? Ask Ilyr."
     ],
     "relatedThreads": [
       "thread_missing_ships",
@@ -34,10 +36,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_visitors_quarters"
     ],
-    "currentState": "Medical attendants offer food, rest and breathing aids to surface guests.",
-    "hookLine": "Please do not swallow the whole packet.",
+    "currentState": "A medic changes a guest’s bandages; another checks an overdue transfer.",
+    "hookLine": "The bruising will heal.",
     "quickLines": [
-      "Please do not swallow the whole packet."
+      "The bruising will heal.",
+      "We never received confirmation of that transfer.",
+      "You may speak privately."
     ],
     "relatedThreads": [
       "thread_missing_ships",
@@ -58,10 +62,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_registry_hall"
     ],
-    "currentState": "Clerks compare manifests and whisper about missing pages.",
-    "hookLine": "There should be an arrival entry for that vessel.",
+    "currentState": "A junior clerk compares a cargo receipt with a missing entry.",
+    "hookLine": "The numbers should match.",
     "quickLines": [
-      "There should be an arrival entry for that vessel."
+      "The numbers should match.",
+      "I can make a copy, but please be discreet.",
+      "Who signed this order?"
     ],
     "relatedThreads": [
       "thread_missing_ships",
@@ -82,10 +88,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_market_concourse"
     ],
-    "currentState": "Merchants, children and workers go about ordinary life in a city below the sea.",
-    "hookLine": "You mean there are markets above, too?",
+    "currentState": "A vendor argues over fees while children stare at surface clothing.",
+    "hookLine": "Do you really have rain above?",
     "quickLines": [
-      "You mean there are markets above, too?"
+      "Do you really have rain above?",
+      "My family has no wish to leave.",
+      "Mind the upper current!"
     ],
     "relatedThreads": [
       "thread_missing_ships",
@@ -106,10 +114,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_civic_forum"
     ],
-    "currentState": "Citizens disagree about whether returning to the surface is desirable.",
-    "hookLine": "Our children were born here.",
+    "currentState": "Students debate ancestral predictions; an elder listens without speaking.",
+    "hookLine": "Proof of land is not proof of safety.",
     "quickLines": [
-      "Our children were born here."
+      "Proof of land is not proof of safety.",
+      "Why must everyone choose the same home?",
+      "Let the visitors speak."
     ],
     "relatedThreads": [
       "thread_missing_ships",
@@ -130,10 +140,12 @@ export const drownedKingdomAmbientCast = [
     "locationIds": [
       "location_cargo_repository"
     ],
-    "currentState": "Workers move crates under unusual sealed orders.",
-    "hookLine": "These were meant for inspection, not disposal.",
+    "currentState": "A hoist operator waits for a disposal seal to be checked.",
+    "hookLine": "That crate came in with the last retrieval.",
     "quickLines": [
-      "These were meant for inspection, not disposal."
+      "That crate came in with the last retrieval.",
+      "Orders say disposal, not inspection.",
+      "The guardian has not been serviced in years."
     ],
     "relatedThreads": [
       "thread_missing_ships",
