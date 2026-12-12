@@ -124,4 +124,76 @@ export const threads = [
             "faction_merfolk",
         ],
     },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "thread_drowned_kingdom",
+    "title": "The Drowned Kingdom",
+    "label": "The Drowned Kingdom",
+    "category": "mystery",
+    "type": "investigation",
+    "status": "active",
+    "summary": "Why did this civilization deliberately submerge, and what has it become?",
+    "currentState": "The party has not yet resolved this question.",
+    "nextPressure": "An interested faction acts if the party delays.",
+    "relatedLocations": [
+      "location_registry_hall",
+      "location_civic_forum"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "thread_surface_evidence",
+    "title": "Evidence of the Surface",
+    "label": "Evidence of the Surface",
+    "category": "mystery",
+    "type": "investigation",
+    "status": "active",
+    "summary": "Can testimony and artifacts establish that the surface survived?",
+    "currentState": "The party has not yet resolved this question.",
+    "nextPressure": "An interested faction acts if the party delays.",
+    "relatedLocations": [
+      "location_registry_hall",
+      "location_civic_forum"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "thread_evidence_suppression",
+    "title": "The Concealed Arrivals",
+    "label": "The Concealed Arrivals",
+    "category": "mystery",
+    "type": "investigation",
+    "status": "active",
+    "summary": "Who is falsifying manifests and removing witnesses?",
+    "currentState": "The party has not yet resolved this question.",
+    "nextPressure": "An interested faction acts if the party delays.",
+    "relatedLocations": [
+      "location_registry_hall",
+      "location_civic_forum"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "thread_restoration_network",
+    "title": "The Four Silent Towers",
+    "label": "The Four Silent Towers",
+    "category": "mystery",
+    "type": "investigation",
+    "status": "active",
+    "summary": "Can the four facilities be restored without compelling the kingdom to ascend?",
+    "currentState": "The party has not yet resolved this question.",
+    "nextPressure": "An interested faction acts if the party delays.",
+    "relatedLocations": [
+      "location_registry_hall",
+      "location_civic_forum"
+    ]
+  }
 ];

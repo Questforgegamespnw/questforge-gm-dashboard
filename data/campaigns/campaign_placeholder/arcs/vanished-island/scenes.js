@@ -71,7 +71,7 @@ export const scenes = [
         modeId: "campaign_placeholder",
         campaignId: "campaign_placeholder",
         arcId: "vanished_island",
-        status: "current",
+        status: "completed",
 
         opening:
             "Another flash burns above the distant treeline—the fading light of the ship's signal flare. Whatever is happening at the shore is happening now.",
@@ -112,5 +112,243 @@ export const scenes = [
             "thread_time_dilation",
         ],
     },
-
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_ship_aftermath",
+    "title": "The Empty Berth",
+    "label": "The Empty Berth",
+    "type": "discovery",
+    "status": "available",
+    "summary": "The ship survives the attack, but a sailor has been carried away.",
+    "opening": "The ship survives the attack, but a sailor has been carried away.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Find the captive sailor",
+      "Stabilize the ship",
+      "Trace the attackers’ retreat"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_island_shore"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_whirlpool_passage",
+    "title": "The Current That Swallows",
+    "label": "The Current That Swallows",
+    "type": "discovery",
+    "status": "available",
+    "summary": "The current is a deliberate transport portal, not a natural deathtrap.",
+    "opening": "The current is a deliberate transport portal, not a natural deathtrap.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Recognize its repeating rhythm",
+      "Choose a safe approach",
+      "Enter or seek an alternate route"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_portal_approach"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_receiving_bay_handoff",
+    "title": "Receiving Bay Seven",
+    "label": "Receiving Bay Seven",
+    "type": "discovery",
+    "status": "available",
+    "summary": "An apologetic official asks a proud sahuagin captain to put down his abducted passenger.",
+    "opening": "An apologetic official asks a proud sahuagin captain to put down his abducted passenger.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Recover the sailor",
+      "Meet Ilyr Venn and Grukk",
+      "Obtain water-breathing aid"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_receiving_bay"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_guest_not_prisoner",
+    "title": "A Guest, Not a Prisoner",
+    "label": "A Guest, Not a Prisoner",
+    "type": "discovery",
+    "status": "available",
+    "summary": "The sailor receives care while the party challenges the retrieval program.",
+    "opening": "The sailor receives care while the party challenges the retrieval program.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Confirm the sailor’s condition",
+      "Learn visitor procedures",
+      "Ask about other captives"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_visitors_quarters"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_ledger_of_arrivals",
+    "title": "The Ledger of Arrivals",
+    "label": "The Ledger of Arrivals",
+    "type": "investigation",
+    "status": "available",
+    "summary": "Some missing ships have records; other entries were erased.",
+    "opening": "Some missing ships have records; other entries were erased.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Compare manifests",
+      "Find witnesses",
+      "Identify suspicious transfers"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_registry_hall"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_question_of_surface",
+    "title": "The Question of the Surface",
+    "label": "The Question of the Surface",
+    "type": "discovery",
+    "status": "available",
+    "summary": "The party’s testimony matters to a divided civilization.",
+    "opening": "The party’s testimony matters to a divided civilization.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Hear restoration arguments",
+      "Challenge suppression",
+      "Choose whether to testify"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_civic_forum"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_confiscated_cargo",
+    "title": "The Confiscated Cargo",
+    "label": "The Confiscated Cargo",
+    "type": "investigation",
+    "status": "available",
+    "summary": "A covert transfer threatens evidence from missing vessels.",
+    "opening": "A covert transfer threatens evidence from missing vessels.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Intercept transfer",
+      "Protect witnesses",
+      "Choose stealth, diplomacy or combat"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_cargo_repository"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "scene_four_silent_towers",
+    "title": "The Four Silent Towers",
+    "label": "The Four Silent Towers",
+    "type": "discovery",
+    "status": "available",
+    "summary": "Ancient plans reveal that four ruined pyramids could restore the option of ascent.",
+    "opening": "Ancient plans reveal that four ruined pyramids could restore the option of ascent.",
+    "pressure": "Surface evidence is contested and may be concealed or moved.",
+    "objectives": [
+      "Learn each pyramid’s role",
+      "Understand that restoration is not authorization"
+    ],
+    "gmBeats": [
+      "Present a choice rather than a mandatory next scene",
+      "Let faction motives be visible through behavior"
+    ],
+    "relatedLocations": [
+      "location_registry_hall"
+    ],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence",
+      "thread_evidence_suppression"
+    ]
+  }
 ];

@@ -1,7 +1,2 @@
-// Add location-based ambient cast imports here.
-// Example:
-// import { exampleLocationAmbientCast } from "./example_location.js";
-
-export const ambientCast = [
-  // ...exampleLocationAmbientCast
-];
+import { drownedKingdomAmbientCast } from "./drowned_kingdom.js";
+export const ambientCast = [...drownedKingdomAmbientCast];

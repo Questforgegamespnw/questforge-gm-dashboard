@@ -262,7 +262,278 @@ export const locations = [
             "The pyramids are currently described as Mayan-inspired rather than literally Mayan.",
         ],
     },
-
-
-
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_portal_approach",
+    "title": "The Current That Swallows",
+    "label": "The Current That Swallows",
+    "type": "site",
+    "establishingShot": "A sheltered cove spirals into a whirlpool that swallows debris without breaking it.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_island_shore",
+      "location_receiving_bay"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_receiving_bay",
+    "title": "Receiving Bay Seven",
+    "label": "Receiving Bay Seven",
+    "type": "site",
+    "establishingShot": "A roaring arrival pool opens onto dry docks; the sea hangs beyond translucent barriers.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_portal_approach",
+      "location_visitors_quarters",
+      "location_registry_hall"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_visitors_quarters",
+    "title": "Visitors’ Quarters",
+    "label": "Visitors’ Quarters",
+    "type": "site",
+    "establishingShot": "A modest air-filled infirmary and guest chamber accommodates unwilling surface visitors.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_receiving_bay",
+      "location_market_concourse"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_registry_hall",
+    "title": "Ledger of Arrivals",
+    "label": "Ledger of Arrivals",
+    "type": "site",
+    "establishingShot": "Tall racks of transit manifests, salvage receipts and censored entries surround busy clerks.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_receiving_bay",
+      "location_cargo_repository",
+      "location_civic_forum"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_market_concourse",
+    "title": "Living Concourse",
+    "label": "Living Concourse",
+    "type": "site",
+    "establishingShot": "Bioluminescent signs, vendors, workers and children make the drowned city unmistakably alive.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_visitors_quarters",
+      "location_civic_forum"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_civic_forum",
+    "title": "The Question of the Surface",
+    "label": "The Question of the Surface",
+    "type": "site",
+    "establishingShot": "Scholars and citizens debate whether the surface is habitable and whether return is desirable.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_registry_hall",
+      "location_market_concourse"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "location_cargo_repository",
+    "title": "Confiscated Cargo Repository",
+    "label": "Confiscated Cargo Repository",
+    "type": "site",
+    "establishingShot": "Sealed crates of surface artifacts wait among ancient cargo guardians and hurried couriers.",
+    "vibe": "Living ancient infrastructure, disputed surface contact",
+    "sensory": [
+      "Low vibration of ancient conduits",
+      "Saltwater and unfamiliar bioluminescent light"
+    ],
+    "function": "Playable node for the missing-sailors investigation",
+    "pressure": "Evidence and witnesses may be transferred or suppressed",
+    "opportunities": [
+      "Investigate arrivals and ship fates",
+      "Speak with citizens or officials",
+      "Follow evidence without requiring a prescribed scene order"
+    ],
+    "dangers": [
+      "Faction interference",
+      "Ancient mechanisms and aquatic hazards"
+    ],
+    "connectedPlaces": [
+      "location_registry_hall"
+    ],
+    "factionsPresent": [
+      "faction_merfolk",
+      "faction_restorationists",
+      "faction_continuance"
+    ],
+    "tags": [
+      "drowned-kingdom",
+      "session-next"
+    ]
+  }
 ];

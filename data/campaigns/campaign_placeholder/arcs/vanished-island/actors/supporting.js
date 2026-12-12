@@ -536,6 +536,246 @@ export const supportingActors = [
       "Use Cobb to validate supernatural clues without providing definitive explanations.",
 
     quote: "These waters have forgotten the moon."
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "actor_ilyr_venn",
+    "name": "Ilyr Venn",
+    "role": "Receiving Bay Administrator",
+    "group": "Drowned Kingdom",
+    "status": "available",
+    "currentLocation": "location_receiving_bay",
+    "currentState": "Resolve the abduction and process visitors humanely",
+    "sticky": true,
+    "presentation": {
+      "vibe": "Receiving Bay Administrator",
+      "physicality": "Aquatic citizen of the Drowned Kingdom",
+      "voice": "Distinct and conversational",
+      "sceneImpact": "Resolve the abduction and process visitors humanely",
+      "visualAnchor": "Receiving Bay Administrator"
+    },
+    "motivation": {
+      "wants": "Resolve the abduction and process visitors humanely",
+      "fears": "Losing control of the situation",
+      "leverage": "Knows transit rules, visitor accommodations and registry procedure"
+    },
+    "knowledge": {
+      "knows": [
+        "Knows transit rules, visitor accommodations and registry procedure"
+      ],
+      "secrets": [
+        "Not every faction has the same information"
+      ]
+    },
+    "quickLines": [
+      "Oh, please. Put him down. Retrieve does not mean brutally kidnap."
+    ],
+    "answerMoments": [],
+    "relationships": [],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence"
+    ],
+    "tags": [
+      "vanished-island",
+      "drowned-kingdom"
+    ],
+    "gmNotes": "Provisional name; use as a flexible actor, not a required scene gate.",
+    "quote": "Oh, please. Put him down. Retrieve does not mean brutally kidnap."
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "actor_captain_grukk",
+    "name": "Captain Grukk",
+    "role": "Sahuagin retrieval captain",
+    "group": "Merfolk",
+    "status": "available",
+    "currentLocation": "location_receiving_bay",
+    "currentState": "Complete retrieval missions proudly and earn recognition",
+    "sticky": true,
+    "presentation": {
+      "vibe": "Sahuagin retrieval captain",
+      "physicality": "Aquatic citizen of the Drowned Kingdom",
+      "voice": "Distinct and conversational",
+      "sceneImpact": "Complete retrieval missions proudly and earn recognition",
+      "visualAnchor": "Sahuagin retrieval captain"
+    },
+    "motivation": {
+      "wants": "Complete retrieval missions proudly and earn recognition",
+      "fears": "Losing control of the situation",
+      "leverage": "Knows surface routes and recent retrievals, not the political implications"
+    },
+    "knowledge": {
+      "knows": [
+        "Knows surface routes and recent retrievals, not the political implications"
+      ],
+      "secrets": [
+        "Not every faction has the same information"
+      ]
+    },
+    "quickLines": [
+      "FOR THE DEEP ONES!"
+    ],
+    "answerMoments": [],
+    "relationships": [],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence"
+    ],
+    "tags": [
+      "vanished-island",
+      "drowned-kingdom"
+    ],
+    "gmNotes": "Provisional name; use as a flexible actor, not a required scene gate.",
+    "quote": "FOR THE DEEP ONES!"
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "actor_scholar_thaless",
+    "name": "Scholar Thaless",
+    "role": "Restorationist scholar",
+    "group": "Drowned Kingdom",
+    "status": "available",
+    "currentLocation": "location_civic_forum",
+    "currentState": "Prove the surface survived and reopen a choice of return",
+    "sticky": false,
+    "presentation": {
+      "vibe": "Restorationist scholar",
+      "physicality": "Aquatic citizen of the Drowned Kingdom",
+      "voice": "Distinct and conversational",
+      "sceneImpact": "Prove the surface survived and reopen a choice of return",
+      "visualAnchor": "Restorationist scholar"
+    },
+    "motivation": {
+      "wants": "Prove the surface survived and reopen a choice of return",
+      "fears": "Losing control of the situation",
+      "leverage": "Knows Great Drowning history and four-pyramid functions"
+    },
+    "knowledge": {
+      "knows": [
+        "Knows Great Drowning history and four-pyramid functions"
+      ],
+      "secrets": [
+        "Not every faction has the same information"
+      ]
+    },
+    "quickLines": [
+      "You are standing here telling me the sky still exists."
+    ],
+    "answerMoments": [],
+    "relationships": [],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence"
+    ],
+    "tags": [
+      "vanished-island",
+      "drowned-kingdom"
+    ],
+    "gmNotes": "Provisional name; use as a flexible actor, not a required scene gate.",
+    "quote": "You are standing here telling me the sky still exists."
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "actor_councilor_varesh",
+    "name": "Councilor Varesh",
+    "role": "Continuance councilor",
+    "group": "Drowned Kingdom",
+    "status": "available",
+    "currentLocation": "location_civic_forum",
+    "currentState": "Protect the living deep civilization from reckless ascent",
+    "sticky": false,
+    "presentation": {
+      "vibe": "Continuance councilor",
+      "physicality": "Aquatic citizen of the Drowned Kingdom",
+      "voice": "Distinct and conversational",
+      "sceneImpact": "Protect the living deep civilization from reckless ascent",
+      "visualAnchor": "Continuance councilor"
+    },
+    "motivation": {
+      "wants": "Protect the living deep civilization from reckless ascent",
+      "fears": "Losing control of the situation",
+      "leverage": "Knows the political risks; not necessarily the covert suppression cell"
+    },
+    "knowledge": {
+      "knows": [
+        "Knows the political risks; not necessarily the covert suppression cell"
+      ],
+      "secrets": [
+        "Not every faction has the same information"
+      ]
+    },
+    "quickLines": [
+      "Our home is here. Evidence of land is not a mandate to abandon it."
+    ],
+    "answerMoments": [],
+    "relationships": [],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence"
+    ],
+    "tags": [
+      "vanished-island",
+      "drowned-kingdom"
+    ],
+    "gmNotes": "Provisional name; use as a flexible actor, not a required scene gate.",
+    "quote": "Our home is here. Evidence of land is not a mandate to abandon it."
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "actor_sereth_nhal",
+    "name": "Sereth Nhal",
+    "role": "Covert suppression operative",
+    "group": "Drowned Kingdom",
+    "status": "available",
+    "currentLocation": "location_cargo_repository",
+    "currentState": "Keep surface evidence from becoming public",
+    "sticky": false,
+    "presentation": {
+      "vibe": "Covert suppression operative",
+      "physicality": "Aquatic citizen of the Drowned Kingdom",
+      "voice": "Distinct and conversational",
+      "sceneImpact": "Keep surface evidence from becoming public",
+      "visualAnchor": "Covert suppression operative"
+    },
+    "motivation": {
+      "wants": "Keep surface evidence from becoming public",
+      "fears": "Losing control of the situation",
+      "leverage": "Knows falsified manifests and hidden ship transfers"
+    },
+    "knowledge": {
+      "knows": [
+        "Knows falsified manifests and hidden ship transfers"
+      ],
+      "secrets": [
+        "Not every faction has the same information"
+      ]
+    },
+    "quickLines": [
+      "Some truths are dangerous because people will act on them."
+    ],
+    "answerMoments": [],
+    "relationships": [],
+    "relatedThreads": [
+      "thread_missing_ships",
+      "thread_surface_evidence"
+    ],
+    "tags": [
+      "vanished-island",
+      "drowned-kingdom"
+    ],
+    "gmNotes": "Provisional name; use as a flexible actor, not a required scene gate.",
+    "quote": "Some truths are dangerous because people will act on them."
   }
 ];
 

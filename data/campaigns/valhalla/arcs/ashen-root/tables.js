@@ -1,60 +1,52 @@
 export const tables = [
   {
-    "id": "table_ashroot_fake_npc_events",
-    "name": "Ashroot Fake NPC Events",
+    "id": "table_ashroot_subtle_drifts",
+    "name": "Ashroot Tier 1–2 Drifts",
     "modeId": "valhalla",
     "campaignId": "valhalla",
     "arcId": "arc_ashroot",
     "status": "available",
     "die": "1d8",
     "category": "event",
-    "relatedLocation": "",
+    "relatedLocation": "location_ashroot_veilmark",
     "entries": [
-      "NPC greets player like an old friend; they have never met.",
-      "NPC gives correct information for the wrong situation.",
-      "Two NPCs contradict each other directly.",
-      "NPC disappears mid-conversation.",
-      "NPC repeats the same line hours later.",
-      "NPC reacts to something that did not happen.",
-      "NPC claims a player said something they did not.",
-      "NPC refers to a future event."
+      "A staircase is one step to the left of where it was.",
+      "A patron repeats an identical gesture after a pause.",
+      "Footsteps arrive a beat after a walker.",
+      "A merchant recognizes a stranger as a returning customer.",
+      "An item is already resting where the party intended to put it.",
+      "Two townsfolk describe different but sincere versions of yesterday.",
+      "A fireplace cools without its flames changing.",
+      "An NPC thanks a character for advice the character never gave."
     ],
     "tags": [
-      "valhalla",
       "ashroot",
-      "fake-npc",
-      "echo-npc",
-      "memory-drift"
+      "drift"
     ],
-    "gmNotes": "Use 1–2 tells max per Echo NPC."
+    "gmNotes": "Choose, do not blindly roll; use 2–4 small events per session and connect them to existing version threads."
   },
   {
-    "id": "table_ashroot_hallucinations",
-    "name": "Ashroot Quick Hallucinations",
+    "id": "table_ashroot_version_evidence",
+    "name": "Ashroot Corroborating Evidence",
     "modeId": "valhalla",
     "campaignId": "valhalla",
     "arcId": "arc_ashroot",
     "status": "available",
-    "die": "1d8",
-    "category": "hallucination",
-    "relatedLocation": "",
+    "die": "1d6",
+    "category": "evidence",
+    "relatedLocation": "location_ashroot_veilmark",
     "entries": [
-      "A player hears their name from behind.",
-      "Footsteps do not match party count.",
-      "A shadow lags behind.",
-      "A memory feels wrong.",
-      "A reflection smiles first.",
-      "A voice overlaps their own.",
-      "A door leads somewhere else briefly.",
-      "Someone remembers a different outcome."
+      "A ledger carries a valid entry the party never made.",
+      "A room contains a bag already unpacked.",
+      "An NPC quotes a PC’s characteristic phrasing from an unwitnessed conversation.",
+      "A fixed item has tool marks matching a PC’s technique.",
+      "A used cup and moved chair indicate someone already sat there.",
+      "Two witnesses confirm incompatible accounts without lying."
     ],
     "tags": [
-      "valhalla",
       "ashroot",
-      "hallucination",
-      "player-specific",
-      "identity"
+      "evidence"
     ],
-    "gmNotes": "Delivery rule: “Only you notice this.” Trigger 1 per session, max 2."
+    "gmNotes": "Evidence is real. Avoid hiding all corroboration behind a skill check."
   }
 ];

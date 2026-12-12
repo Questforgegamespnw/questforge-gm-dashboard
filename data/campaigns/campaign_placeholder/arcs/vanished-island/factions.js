@@ -73,21 +73,22 @@ export const factions = [
 
     {
         id: "faction_merfolk",
-        title: "The Merfolk",
-        label: "Merfolk",
+        title: "Sahuagin Retrieval Crews",
+        label: "Merfolk / Sahuagin",
         type: "island-inhabitants",
         modeId: "campaign_placeholder",
         campaignId: "campaign_placeholder",
         arcId: "vanished_island",
 
         summary:
-            "Aquatic inhabitants currently attacking the expedition ship near the island's shore.",
+            "Sahuagin retrieval crews serving the Deep Ones; competent navigators and fighters, but dangerously literal in their efforts to retrieve surface witnesses.",
 
         goals: [
-            "Unknown",
+            "Retrieve living evidence of surface civilization",
+            "Serve the Deep Ones loyally",
         ],
 
-        status: "hostile",
+        status: "active",
 
         gmNotes: [
             "Do not assume the merfolk are inherently malicious.",
@@ -95,6 +96,72 @@ export const factions = [
             "They may be guardians, victims, opportunists, or agents of another force.",
         ],
     },
-
-
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "faction_restorationists",
+    "title": "The Restorationists",
+    "label": "The Restorationists",
+    "type": "political",
+    "summary": "Gather proof of surviving surface civilization and restore the option of ascent.",
+    "goals": [
+      "Gather proof of surviving surface civilization and restore the option of ascent."
+    ],
+    "status": "active",
+    "gmNotes": [
+      "Not every supporter approves of illegal operations."
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "faction_continuance",
+    "title": "The Continuance",
+    "label": "The Continuance",
+    "type": "political",
+    "summary": "Preserve deep civilization and resist any forced return.",
+    "goals": [
+      "Preserve deep civilization and resist any forced return."
+    ],
+    "status": "active",
+    "gmNotes": [
+      "Not every supporter approves of illegal operations."
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "faction_suppression_cell",
+    "title": "The Suppression Cell",
+    "label": "The Suppression Cell",
+    "type": "political",
+    "summary": "Secretly destroy evidence and intimidate witnesses to forestall political upheaval.",
+    "goals": [
+      "Secretly destroy evidence and intimidate witnesses to forestall political upheaval."
+    ],
+    "status": "active",
+    "gmNotes": [
+      "Not every supporter approves of illegal operations."
+    ]
+  },
+  {
+    "modeId": "campaign_placeholder",
+    "campaignId": "campaign_placeholder",
+    "arcId": "vanished_island",
+    "id": "faction_open_current",
+    "title": "The Open Current",
+    "label": "The Open Current",
+    "type": "political",
+    "summary": "Support voluntary contact and a future linking surface and deep.",
+    "goals": [
+      "Support voluntary contact and a future linking surface and deep."
+    ],
+    "status": "active",
+    "gmNotes": [
+      "Not every supporter approves of illegal operations."
+    ]
+  }
 ];

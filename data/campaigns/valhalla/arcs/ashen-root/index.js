@@ -1,0 +1,12 @@
+import { arcConfig } from "./arc_config.js";
+import { actors } from "./actors.js";
+import { ambientCast } from "./ambient_cast.js";
+import { factions } from "./factions.js";
+import { locations } from "./locations.js";
+import { references } from "./references.js";
+import { scenes } from "./scenes.js";
+import { fireableMoments } from "./fireable_moments.js";
+import { tables } from "./tables.js";
+import { threads } from "./threads.js";
+import { trackers } from "./trackers.js";
+export const ashrootArc = {config: arcConfig, actors, factions, locations, references, scenes, fireableMoments, tables, threads, trackers, ambientCast};
